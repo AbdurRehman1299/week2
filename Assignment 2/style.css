@@ -1,0 +1,53 @@
+body{
+    margin: 0 150px;
+    background-color: red;
+}
+header{
+    background-color: black;
+    height: 220px;
+}
+
+header .banner img{
+    width: 100%;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    color: white;
+    padding-right: 40px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+}
+
+.container{
+    display: flex;
+    height: 496px;
+}
+
+.left{
+    background-color: green;
+    flex: 1;
+    color: white;
+}
+
+.right{
+    background-color: orange;
+    flex: 3;
+    color: white;
+}
+footer{
+    background-color: blue;
+    height: 99px;
+    color: white;
+}

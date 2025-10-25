@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Form</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <td><label for="name">Name </label></td>
+            <td><input type="text" id="name" placeholder="Enter Name"></td>
+        </tr>
+        <tr>
+            <td><label for="email">Email </label></td>
+            <td><input type="email" id="email" placeholder="Enter Email"></td>
+        </tr>
+        <tr>
+            <td><label for="mobile">Mobile Number </label></td>
+            <td><input type="tel" id="mobile" placeholder="Enter Mobile Number"></td>
+        </tr>
+        <tr>
+            <td><label for="arrival">Arrival Date </label></td>
+            <td><input type="date" id="arrival"></td>
+        </tr>
+        <tr>
+            <td><label>Room Type </label></td>
+            <td><input type="radio" id="single" name="room">
+                <label for="single">Single</label>
+                <input type="radio" id="double" name="room">
+                <label for="double">Double</label>
+                <input type="radio" id="presedential" name="room">
+                <label for="presedential">Presedential Suite</label>
+            </td>
+        </tr>
+        <tr>
+            <td><label>Preferences </label></td>
+            <td><input type="checkbox" id="nonsmoking">
+                <label for="nonsmoking">Non Smoking</label>
+                <input type="checkbox" id="internet">
+                <label for="internet">Internet</label>
+                <input type="checkbox" id="mattress">
+                <label for="mattress">Firm Mattress</label>
+            </td>
+        </tr>
+        <tr>
+            <td><label for="payment">Mode of payment </label></td>
+            <td><select id="payment">
+                <option>Select</option>
+                <option>Cash</option>
+                <option>Card</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="padding-left: 182px;"><input type="submit" value="Submit"></td>
+        </tr>
+    </table>
+</body>
+</html>
